@@ -8,19 +8,14 @@
 <meta name="description" content="博客文章：摄影笔记与记录（相辅于相册的文字部分）">
 
 <meta name="author" content="zhongwenli">
-<link rel="icon" href="/">
-<link rel="shortcut icon" href="/">
-
-
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="">
+<link rel="icon" href="/favicon.svg">
+<link rel="shortcut icon" href="/favicon.svg">
+<meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="文章 - Photo"><meta name="twitter:description" content="博客文章：摄影笔记与记录（相辅于相册的文字部分）">
-
 
 <meta property="og:title" content="文章 - Photo"><meta property="og:description" content="博客文章：摄影笔记与记录（相辅于相册的文字部分）">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://hakuba-i.com/posts/">
-<meta property="og:image" content=""><meta property="og:site_name" content="Photo">
+<meta property="og:url" content="https://hakuba-i.com/posts/"><meta property="og:site_name" content="Photo">
 
 
 <meta name="robots" content="index,follow">
@@ -33,18 +28,13 @@
 <link href="/posts/index.xml" rel="feed" type="application/rss+xml" title="Photo">
 
 
-<link rel="stylesheet" href="/css/custom.min.beac3d8ca036cfb5b979c4cbf1d39d944e297eeb515e50eb4418eccfa2ea0ee7.css" integrity="sha256-vqw9jKA2z7W5ecTL8dOdlE4pfutRXlDrRBjsz6LqDuc=">
+<link rel="stylesheet" href="/css/custom.min.ac26a36449c5ade44e145685302b561e40b59abc48e283270e880b2781c0c8ca.css" integrity="sha256-rCajZEnFreROFFaFMCtWHkC1mrxI4oMnDogLJ4HAyMo=">
 
 
 </head>
 <body class="loading">
     <div id="wrapper"><header id="header">
-    <h1>
-
-    
-    <a href="https://hakuba-i.com/"><strong>Photo</strong></a>
-        / Posts
-    </h1>
+    <h1><a href="/"><strong>Photo</strong></a> / 文章</h1>
     	<nav>
 		<ul>
 		
@@ -67,28 +57,9 @@
     
     
     
-    <ul class="posts-list">
-        
-        <li>
-            <h2><a href="/posts/welcome/">Welcome</a></h2>
-            
-            <p class="posts-date">2026-12-24</p>
-            
-            
-            <p>这是一篇示例文章：说明本站「相册为主、文章为辅」的用法。看完即可删除或改写。</p>
-            
-        </li>
-        
-    </ul>
+    <p>暂无文章。</p>
     
 </section>
-<style>
-    .posts-page { max-width: 760px; margin: 0 auto; line-height: 1.7; }
-    .posts-page .posts-list { list-style: none; padding-left: 0; }
-    .posts-page .posts-list li { margin-bottom: 1.6em; }
-    .posts-page .posts-list h2 { margin-bottom: 0.1em; }
-    .posts-page .posts-date { opacity: 0.7; font-size: 0.85em; margin: 0.1em 0; }
-</style>
 
         </div><!-- Footer -->
     <footer id="footer" class="panel">
@@ -96,8 +67,7 @@
             <div>
                 <section>
                     <h2>About</h2>
-                    <p>在这里填写本站介绍：你的摄影主题、拍摄设备或联系方式说明。</p>
-                    <p>博客文章：摄影笔记与记录（相辅于相册的文字部分）</p>
+                    <p>摄影日记与随笔记录。</p>
                 </section>
                 <section>
                     <h2>Follow me</h2>
@@ -116,6 +86,26 @@
     </footer>
 
     </div><script src="/js/custom.min.f1d4a9b4ba34afdec7afb3557725e498adcd5663beaf3c2abaf0bd170bacb813.js" integrity="sha256-8dSptLo0r97Hr7NVdyXkmK3NVmO&#43;rzwquvC9FwusuBM="></script>
+<script>
+(function($) {
+    $(function() {
+        var renderDate = function(item) {
+            var d = item && item.el && item.el.attr('data-date');
+            var mfp = $.magnificPopup.instance;
+            if (!d || !mfp || !mfp.content) return;
+            var $surround = mfp.content.find('.caption-surround');
+            $surround.find('.lightbox-date').remove();
+            $surround.append($('<p class="lightbox-date" />').text(d));
+        };
+        $('.gallery-item').on('mfpChange', function(e, item) {
+            renderDate(item);
+        });
+        if ($.magnificPopup.instance && $.magnificPopup.instance.isOpen) {
+            renderDate($.magnificPopup.instance.currItem);
+        }
+    });
+})(jQuery);
+</script>
 
 </body>
 </html>

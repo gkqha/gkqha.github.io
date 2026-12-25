@@ -8,19 +8,14 @@
 <meta name="description" content="Photo - 我的摄影博客首页">
 
 <meta name="author" content="zhongwenli">
-<link rel="icon" href="/">
-<link rel="shortcut icon" href="/">
-
-
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://hakuba-i.com/%E6%97%A5%E8%AE%B0/2026-12/1797756032000_R000001120261220.jpg">
+<link rel="icon" href="/favicon.svg">
+<link rel="shortcut icon" href="/favicon.svg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://hakuba-i.com/%E6%97%A5%E8%AE%B0/2026-12/1797756032000_R000001120261220_hu_6188fa8568407b8b.jpg">
 <meta name="twitter:title" content="Photo"><meta name="twitter:description" content="Photo - 我的摄影博客首页">
-
 
 <meta property="og:title" content="Photo"><meta property="og:description" content="Photo - 我的摄影博客首页">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://hakuba-i.com/">
-<meta property="og:image" content="https://hakuba-i.com/%E6%97%A5%E8%AE%B0/2026-12/1797756032000_R000001120261220.jpg"><meta property="og:site_name" content="Photo">
+<meta property="og:url" content="https://hakuba-i.com/"><meta property="og:image" content="https://hakuba-i.com/%E6%97%A5%E8%AE%B0/2026-12/1797756032000_R000001120261220_hu_6188fa8568407b8b.jpg"><meta property="og:site_name" content="Photo">
 
 
 <meta name="robots" content="index,follow">
@@ -33,17 +28,13 @@
 <link href="/index.xml" rel="feed" type="application/rss+xml" title="Photo">
 
 
-<link rel="stylesheet" href="/css/custom.min.beac3d8ca036cfb5b979c4cbf1d39d944e297eeb515e50eb4418eccfa2ea0ee7.css" integrity="sha256-vqw9jKA2z7W5ecTL8dOdlE4pfutRXlDrRBjsz6LqDuc=">
+<link rel="stylesheet" href="/css/custom.min.ac26a36449c5ade44e145685302b561e40b59abc48e283270e880b2781c0c8ca.css" integrity="sha256-rCajZEnFreROFFaFMCtWHkC1mrxI4oMnDogLJ4HAyMo=">
 
 
 </head>
 <body class="loading">
     <div id="wrapper"><header id="header">
-    <h1>
-
-    
-    <a href="https://hakuba-i.com/"><strong>Photo</strong></a>
-    </h1>
+    <h1><a href="/"><strong>Photo</strong></a></h1>
     	<nav>
 		<ul>
 		
@@ -60,14 +51,14 @@
 
 
 
-<div class="flexrow">
+<div class="flexrow single-col">
         <div class="flexcol">
-            <article class="thumb">
-                    <a href="/%E6%97%A5%E8%AE%B0/" class="link" tabindex="0"><img src="/%E6%97%A5%E8%AE%B0/2026-12/1797756032000_R000001120261220_hu_49cf75b08cd2c94d.webp" alt="日记"></a>
+            <article class="thumb" style="order: 0;">
+                    <a href="/%E6%97%A5%E8%AE%B0/" class="link" tabindex="0">
+                        <img src="/%E6%97%A5%E8%AE%B0/2026-12/1797756032000_R000001120261220_hu_1ddc155d92e3e3a4.webp" width="800" height="533" loading="lazy" decoding="async" alt="日记">
+                    </a>
                     <h2>日记</h2>
             </article>
-        </div>
-        <div class="flexcol">
         </div>
 </div>
 
@@ -79,8 +70,7 @@
             <div>
                 <section>
                     <h2>About</h2>
-                    <p>在这里填写本站介绍：你的摄影主题、拍摄设备或联系方式说明。</p>
-                    <p>Photo - 我的摄影博客首页</p>
+                    <p>摄影日记与随笔记录。</p>
                 </section>
                 <section>
                     <h2>Follow me</h2>
@@ -99,6 +89,26 @@
     </footer>
 
     </div><script src="/js/custom.min.f1d4a9b4ba34afdec7afb3557725e498adcd5663beaf3c2abaf0bd170bacb813.js" integrity="sha256-8dSptLo0r97Hr7NVdyXkmK3NVmO&#43;rzwquvC9FwusuBM="></script>
+<script>
+(function($) {
+    $(function() {
+        var renderDate = function(item) {
+            var d = item && item.el && item.el.attr('data-date');
+            var mfp = $.magnificPopup.instance;
+            if (!d || !mfp || !mfp.content) return;
+            var $surround = mfp.content.find('.caption-surround');
+            $surround.find('.lightbox-date').remove();
+            $surround.append($('<p class="lightbox-date" />').text(d));
+        };
+        $('.gallery-item').on('mfpChange', function(e, item) {
+            renderDate(item);
+        });
+        if ($.magnificPopup.instance && $.magnificPopup.instance.isOpen) {
+            renderDate($.magnificPopup.instance.currItem);
+        }
+    });
+})(jQuery);
+</script>
 
 </body>
 </html>

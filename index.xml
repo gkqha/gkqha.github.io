@@ -10,15 +10,8 @@
 		
 		
 		
-			<lastBuildDate>Thu, 24 Dec 2026 14:39:49 +0800</lastBuildDate>
+			<lastBuildDate></lastBuildDate>
 		
 			<atom:link href="https://hakuba-i.com/index.xml" rel="self" type="application/rss+xml" />
-			<item>
-				<title>Welcome</title>
-				<link>https://hakuba-i.com/posts/welcome/</link>
-				<pubDate>Thu, 24 Dec 2026 14:39:49 +0800</pubDate>
-				<guid>https://hakuba-i.com/posts/welcome/</guid>
-				<description>&lt;p&gt;这是一篇示例文章，用来验证博客文章功能是否正常。&lt;/p&gt;&#xA;&lt;h2 id=&#34;用法速记&#34;&gt;用法速记&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;新建文章&lt;/strong&gt;：运行 &lt;code&gt;hugo new posts/文章名.md&lt;/code&gt;，然后把正文写在 frontmatter 下面的区域；&lt;code&gt;description&lt;/code&gt; 字段会显示在文章列表页的标题下方。&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;本地预览&lt;/strong&gt;：运行 &lt;code&gt;hugo server&lt;/code&gt; 打开站点首页，点顶栏的「文章」进入列表。&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;相册不受影响&lt;/strong&gt;：照片仍然放在 &lt;code&gt;assets/相册名/&lt;/code&gt; 下，用 &lt;code&gt;hugo new 相册名/_index.md&lt;/code&gt; 建相册页，首页画廊只展示相册。&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;确认无误后，删除本文件 &lt;code&gt;content/posts/welcome.md&lt;/code&gt; 即可，或者直接改写成你的第一篇文章。&lt;/p&gt;</description>
-			</item>
 	</channel>
 </rss>
